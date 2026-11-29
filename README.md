@@ -142,4 +142,4 @@ See [`CITATION.cff`](CITATION.cff). The paper cites release **v2.6.7**, which re
 
 ## License
 
-MIT for the code. The input data keep their own terms (PDS SBN; the AsteroidCatalog's sources). The AASTeX 7.0.1 class and bibliography styles in `paper/` come from CTAN under the LaTeX Project Public License 1.3c; `aasjournalv7tie.bst` is a renamed, modified copy, as that license asks.
+MIT for the code ([`LICENSE`](LICENSE)). The paper's text, `paper/main.tex` and the PDF built from it, is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/): it may be shared and adapted with credit to L. M. Edwards (2026). The input data keep their own terms (PDS SBN; the AsteroidCatalog's sources). The AASTeX 7.0.1 class and bibliography styles in `paper/` come from CTAN under the LaTeX Project Public License 1.3c; `aasjournalv7tie.bst` is a renamed, modified copy, as that license asks.

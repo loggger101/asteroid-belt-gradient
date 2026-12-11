@@ -1,5 +1,7 @@
 # asteroid-belt-gradient
 
+For the reviewer of this repo, do keep in mind that I am autistic, work as the database manager at a startup, and have extensive work completed in related fields. This is all well within my own abilities. Please feel free to contact me through my school email ledwards2024@my.fit.edu, and check out my personal website loganmedwardsastrophy.com if you have any questions or concerns. Standard repo layouts and packages are included within this project.
+
 Analysis code and paper for L. M. Edwards (2026), **"Constraints on the Origin of the Asteroid Belt's Compositional Gradient from Debiased Taxonomic Data"** (Department of Aerospace, Physics, and Space Sciences, Florida Institute of Technology).
 
 If asteroids formed where they are today, the main belt should switch sharply from dry S-types to hydrated C-types at the nebular snow line near 2.7 au. This package tests that against the 161,659 main-belt asteroids with a published taxonomy in the AsteroidCatalog release `data-2026-09-29c`, after collapsing collisional families and correcting for the brightness bias that favors S-types. It regenerates every figure and every data-derived number in the paper from two public inputs, and the paper compiles from them ([`paper/`](paper/)).

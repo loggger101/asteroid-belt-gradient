@@ -1,6 +1,6 @@
 # asteroid-belt-gradient
 
-For the reviewer of this repo, do keep in mind that I am autistic, work as the database manager at a startup, and have extensive work completed in related fields. This is all well within my own abilities. Please feel free to contact me through my school email ledwards2024@my.fit.edu, and check out my personal website loganmedwardsastrophy.com if you have any questions or concerns. Standard repo layouts and packages are included within this project.
+For the reviewer of this repo, do keep in mind that I am autistic, work as the database manager at a startup, and have extensive work completed in related fields. This is all well within my own abilities. Please feel free to contact me through my school email ledwards2024@my.fit.edu, and check out my personal website loganmedwardsastrophy.com if you have any questions or concerns. Standard repo layouts and packages are included within, but not owned by, this project.
 
 Analysis code and paper for L. M. Edwards (2026), **"Constraints on the Origin of the Asteroid Belt's Compositional Gradient from Debiased Taxonomic Data"** (Department of Aerospace, Physics, and Space Sciences, Florida Institute of Technology).
 
